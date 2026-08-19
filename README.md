@@ -9,7 +9,7 @@ category folders (Images, Documents, Videos, Music, ...) based on file
 extension. Built as a hands-on project to learn Python's `os`, `shutil`,
 `hashlib`, and `argparse` modules through real automation.
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [Features](#features)
 - [Installation](#installation)
@@ -20,7 +20,7 @@ extension. Built as a hands-on project to learn Python's `os`, `shutil`,
 - [Lessons Learned](#lessons-learned)
 - [License](#license)
 
-## Features
+## ✨ Features
 
 - **Automatic categorization** — sorts files into folders based on extension,
   using a fully customizable rule set.
@@ -45,7 +45,7 @@ extension. Built as a hands-on project to learn Python's `os`, `shutil`,
 - **Activity logging** — every action is recorded with a timestamp in
   `organizer.log` for later review.
 
-## Installation
+## 🚀 Installation
 
 Requires Python 3.8+. No external dependencies — only the standard library.
 
@@ -54,7 +54,7 @@ git clone <your-repo-url>
 cd file_organizer
 ```
 
-## Usage
+## 🛠️ Usage
 
 ```bash
 # Preview what would happen, without moving anything
@@ -102,7 +102,7 @@ test_folder/
 │   └── video.mp4
 ```
 
-## Configuration
+## ⚙️ Configuration
 
 On first run, `organizer_config.json` is created automatically with default
 categories:
@@ -119,7 +119,7 @@ categories:
 Edit this file to add extensions or entire new categories — no code changes
 required. Files that don't match any category are placed in `Others/`.
 
-## Safety notes
+## ⚠️ Safety notes
 
 - Always run with `--dry-run` first when pointing the tool at a new
   directory, to review what will happen.
@@ -129,7 +129,7 @@ required. Files that don't match any category are placed in `Others/`.
   restores file locations — it does not recreate deleted duplicates (since
   their content was never lost, only a redundant copy was removed).
 
-## Technical details
+## 🧩 Technical details
 
 This project was built incrementally to practice:
 
@@ -146,7 +146,7 @@ This project was built incrementally to practice:
 - **Defensive programming** — path validation to prevent destructive
   operations on protected system paths
 
-## Lessons Learned
+## 🐛 Lessons Learned
 
 A few real bugs I ran into while building this, and what they taught me:
 
@@ -177,6 +177,4 @@ A few real bugs I ran into while building this, and what they taught me:
   loop) means a single locked or permission-denied file gets logged and
   skipped, while the rest of the directory still gets organized.
 
-## License
-
-MIT
+## 📄 License
