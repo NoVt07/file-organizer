@@ -178,3 +178,4 @@ A few real bugs I ran into while building this, and what they taught me:
   skipped, while the rest of the directory still gets organized.
 
 ## 📄 License
+  MIT
