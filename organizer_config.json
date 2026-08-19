@@ -1,0 +1,23 @@
+{
+  "Images": [
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".gif"
+  ],
+  "Documents": [
+    ".pdf",
+    ".doc",
+    ".docx",
+    ".txt"
+  ],
+  "Videos": [
+    ".mp4",
+    ".avi",
+    ".mov"
+  ],
+  "Music": [
+    ".mp3",
+    ".wav"
+  ]
+}

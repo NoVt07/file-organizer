@@ -1,0 +1,6 @@
+# This project uses only the Python standard library
+# (os, shutil, hashlib, json, sys, argparse, logging) — no external
+# packages are required.
+#
+# This file is kept as a convention so anyone browsing the repo can
+# confirm at a glance that there's nothing to install with pip.
