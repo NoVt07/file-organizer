@@ -58,10 +58,10 @@ cd file_organizer
 
 ```bash
 # Preview what would happen, without moving anything
-python organizer.py Downloads --dry-run
+python organizer.py test_folder --dry-run
 
 # Organize a folder for real (asks for confirmation first)
-python organizer.py Downloads
+python organizer.py test_folder
 
 # Organize the current directory
 python organizer.py
@@ -79,23 +79,27 @@ python organizer.py --undo
 
 Before:
 ```
-Downloads/
+test_folder/
 ├── report.pdf
-├── vacation.jpg
-├── song.mp3
-├── screenshot.png
+├── photo.jpg
+├── voice.mp3
+├── test.xyz
+├── video.mp4
 ```
 
-After running `python organizer.py Downloads`:
+After running `python organizer.py test_folder`:
 ```
-Downloads/
+test_folder/
 ├── Documents/
 │   └── report.pdf
 ├── Images/
-│   ├── vacation.jpg
-│   └── screenshot.png
+│   └── photo.jpg
 ├── Music/
-│   └── song.mp3
+│   └── voice.mp3
+├── Others/
+│   └── test.xyz
+├── Videos/
+│   └── video.mp4
 ```
 
 ## Configuration
